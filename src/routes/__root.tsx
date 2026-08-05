@@ -82,7 +82,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Experienced coaching for Nursery to Class 10, all boards and all subjects, by Mukta with 22 years of teaching experience.",
+          "Experienced coaching for Nursery to Class 10 in all subjects, by Mukta with 22 years of teaching experience.",
       },
       { name: "author", content: "Education Point" },
       { property: "og:site_name", content: "Education Point" },
