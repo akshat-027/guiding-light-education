@@ -14,8 +14,8 @@ export const faqs = [
     a: "Classes from Nursery, LKG and UKG right through to Class 10 are taught, with teaching adapted to each stage.",
   },
   {
-    q: "Which boards are covered?",
-    a: "All boards are covered, including CBSE, ICSE and State board syllabi. Teaching follows your child's own school curriculum.",
+    q: "Is teaching matched to my child's school syllabus?",
+    a: "Yes. Lessons follow your child's own school curriculum, so classwork, homework and tests always stay in sync.",
   },
   {
     q: "Are all subjects available?",
@@ -31,7 +31,7 @@ export const faqs = [
   },
   {
     q: "How does the admission process work?",
-    a: "Get in touch to discuss your child's class, board and current subjects. After a short conversation about their needs, a suitable batch and timing are confirmed.",
+    a: "Get in touch to discuss your child's class and current subjects. After a short conversation about their needs, a suitable batch and timing are confirmed.",
   },
 ];
 

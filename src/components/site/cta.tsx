@@ -19,7 +19,7 @@ export function Cta() {
               </h2>
               <p className="mx-auto mt-5 max-w-xl leading-relaxed text-foreground/80">
                 Seats in each batch are limited so that every student receives proper attention.
-                Talk to Mukta today about your child&apos;s class, board and subjects — and take the
+                Talk to Mukta today about your child&apos;s class and subjects — and take the
                 first step together.
               </p>
               <div className="mt-9 flex flex-wrap justify-center gap-3">

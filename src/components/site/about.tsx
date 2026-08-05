@@ -28,7 +28,7 @@ export function About() {
               <div className="mt-8 grid grid-cols-2 gap-4">
                 {[
                   ["Nursery – Class 10", "Every stage covered"],
-                  ["All Boards", "One trusted teacher"],
+                  ["All Subjects", "One trusted teacher"],
                 ].map(([t, s]) => (
                   <div key={t} className="rounded-2xl bg-card/80 p-4 backdrop-blur">
                     <p className="font-display text-sm font-bold">{t}</p>
