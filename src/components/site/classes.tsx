@@ -19,10 +19,10 @@ const groups = [
   },
   {
     icon: GraduationCap,
-    title: "Middle & Board Years",
+    title: "Middle & Senior Years",
     range: "Class 6 – Class 10",
     items: ["Class 6", "Class 7", "Class 8", "Class 9", "Class 10"],
-    text: "Concept depth, regular tests and focused preparation for board exams.",
+    text: "Concept depth, regular tests and focused preparation for final exams.",
   },
 ];
 
@@ -36,8 +36,8 @@ export function Classes() {
         <SectionHeading
           eyebrow="Classes"
           title="From first alphabets to"
-          highlight="board exams"
-          description="All subjects. All boards. One experienced teacher who knows your child's journey from start to finish."
+          highlight="Class 10 exams"
+          description="All subjects, one experienced teacher who knows your child's journey from start to finish."
         />
 
         <div className="mt-14 grid gap-5 lg:grid-cols-3">
@@ -71,9 +71,8 @@ export function Classes() {
 
         <Reveal delay={0.1}>
           <p className="mx-auto mt-10 max-w-2xl rounded-2xl border border-border bg-card p-5 text-center text-sm text-muted-foreground shadow-[var(--shadow-soft)]">
-            <strong className="text-foreground">All subjects</strong> and{" "}
-            <strong className="text-foreground">all boards</strong> are covered, including CBSE,
-            ICSE and State boards.
+            <strong className="text-foreground">All subjects</strong> are covered, and teaching
+            always follows your child&apos;s own school syllabus.
           </p>
         </Reveal>
       </div>

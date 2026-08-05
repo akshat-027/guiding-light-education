@@ -142,7 +142,7 @@ export function Contact() {
                     name="message"
                     rows={4}
                     maxLength={600}
-                    placeholder="Subjects, board, or anything you'd like to share"
+                    placeholder="Subjects, timings, or anything you'd like to share"
                     className="mt-2 rounded-xl"
                   />
                 </div>

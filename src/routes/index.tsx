@@ -7,8 +7,10 @@ import { About } from "@/components/site/about";
 import { WhyUs } from "@/components/site/why-us";
 import { Classes } from "@/components/site/classes";
 import { Approach } from "@/components/site/approach";
-import { Testimonials } from "@/components/site/testimonials";
 import { Faq, faqs } from "@/components/site/faq";
+import { Marquee } from "@/components/site/marquee";
+import { Aurora } from "@/components/site/aurora";
+import { ScrollProgress } from "@/components/site/scroll-progress";
 import { Cta } from "@/components/site/cta";
 import { Contact } from "@/components/site/contact";
 import { Footer } from "@/components/site/footer";
@@ -17,7 +19,7 @@ import { site } from "@/lib/site";
 
 const title = "Education Point — Coaching from Nursery to Class 10 | 22 Yrs";
 const description =
-  "Education Point by Mukta: 22 years of experienced coaching for Nursery to Class 10, all boards and all subjects, with small batches and personal attention.";
+  "Education Point by Mukta: 22 years of experienced coaching for Nursery to Class 10 in all subjects, with small batches and personal attention.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -50,7 +52,7 @@ export const Route = createFileRoute("/")({
             addressCountry: "IN",
           },
           areaServed: "Bishan Nagar",
-          knowsAbout: ["Nursery to Class 10 tuition", "All boards", "All subjects"],
+          knowsAbout: ["Nursery to Class 10 tuition", "All subjects", "Concept-first teaching"],
         }),
       },
       {
@@ -72,16 +74,18 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <div className="min-h-dvh overflow-x-clip bg-background">
+    <div className="min-h-dvh overflow-x-clip">
+      <Aurora />
+      <ScrollProgress />
       <Navbar />
       <main>
         <Hero />
         <Trust />
         <About />
+        <Marquee />
         <WhyUs />
         <Classes />
         <Approach />
-        <Testimonials />
         <Faq />
         <Cta />
         <Contact />
