@@ -13,7 +13,7 @@ const items = [
 
 export function Trust() {
   return (
-    <section aria-label="Why parents trust Education Point" className="relative py-6 sm:py-10">
+    <section aria-label="Why parents trust Knowledge Point" className="relative py-6 sm:py-10">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {items.map((item, i) => (

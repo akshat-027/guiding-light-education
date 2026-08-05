@@ -17,9 +17,9 @@ import { Footer } from "@/components/site/footer";
 import { WhatsAppFab } from "@/components/site/whatsapp-fab";
 import { site } from "@/lib/site";
 
-const title = "Education Point — Coaching from Nursery to Class 10 | 22 Yrs";
+const title = "Knowledge Point — Coaching from Nursery to Class 10 | 22 Yrs";
 const description =
-  "Education Point by Mukta: 22 years of experienced coaching for Nursery to Class 10 in all subjects, with small batches and personal attention.";
+  "Knowledge Point by Mukta: 22 years of experienced coaching for Nursery to Class 10 in all subjects, with small batches and personal attention.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

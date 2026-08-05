@@ -10,7 +10,7 @@ import { site } from "@/lib/site";
 
 export const faqs = [
   {
-    q: "Which classes are taught at Education Point?",
+    q: "Which classes are taught at Knowledge Point?",
     a: "Classes from Nursery, LKG and UKG right through to Class 10 are taught, with teaching adapted to each stage.",
   },
   {

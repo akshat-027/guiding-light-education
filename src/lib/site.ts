@@ -1,5 +1,5 @@
 export const site = {
-  name: "Education Point",
+  name: "Knowledge Point",
   teacher: "Mukta",
   years: 22,
   phone: "+91 97805 75832",
@@ -7,7 +7,7 @@ export const site = {
   whatsapp:
     "https://wa.me/919780575832?text=" +
     encodeURIComponent(
-      "Hello, I would like to know more about admissions at Education Point.",
+      "Hello, I would like to know more about admissions at Knowledge Point.",
     ),
   email: "dmukta820@gmail.com",
   address: ["Old Bishan Nagar", "Street No. 4", "House No. 85"],

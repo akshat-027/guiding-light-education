@@ -7,7 +7,7 @@ export function WhatsAppFab() {
       href={site.whatsapp}
       target="_blank"
       rel="noreferrer noopener"
-      aria-label="Chat with Education Point on WhatsApp"
+      aria-label="Chat with Knowledge Point on WhatsApp"
       className="fixed right-5 bottom-5 z-50 grid size-14 place-items-center rounded-full bg-[image:var(--gradient-brand)] text-primary-foreground shadow-[var(--shadow-glow)] transition-transform duration-300 hover:scale-110 sm:right-8 sm:bottom-8"
     >
       <MessageCircle className="size-6" aria-hidden="true" />

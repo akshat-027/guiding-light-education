@@ -87,7 +87,7 @@ export function Hero() {
               src="/TeacherMukta.jpeg"
               width={896}
               height={1194}
-              alt="Mukta, the teacher at Education Point, standing in her classroom"
+              alt="Mukta, the teacher at Knowledge Point, standing in her classroom"
               className="aspect-4/5 w-full object-cover"
             />
           </div>

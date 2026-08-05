@@ -45,7 +45,7 @@ export function Contact() {
 
     setErrors({});
     const v = result.data;
-    const text = `Admission enquiry for Education Point\n\nParent: ${v.parent}\nStudent: ${v.student}\nClass: ${v.grade}\nPhone: ${v.phone}${v.message ? `\nMessage: ${v.message}` : ""}`;
+    const text = `Admission enquiry for Knowledge Point\n\nParent: ${v.parent}\nStudent: ${v.student}\nClass: ${v.grade}\nPhone: ${v.phone}${v.message ? `\nMessage: ${v.message}` : ""}`;
     window.open(
       `https://wa.me/919780575832?text=${encodeURIComponent(text)}`,
       "_blank",

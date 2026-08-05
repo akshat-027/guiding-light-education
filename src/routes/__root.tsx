@@ -78,14 +78,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Education Point — Coaching from Nursery to Class 10" },
+      { title: "Knowledge Point — Coaching from Nursery to Class 10" },
       {
         name: "description",
         content:
           "Experienced coaching for Nursery to Class 10 in all subjects, by Mukta with 22 years of teaching experience.",
       },
-      { name: "author", content: "Education Point" },
-      { property: "og:site_name", content: "Education Point" },
+      { name: "author", content: "Knowledge Point" },
+      { property: "og:site_name", content: "Knowledge Point" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

@@ -12,7 +12,7 @@ const phrases = [
 export function Marquee() {
   return (
     <section
-      aria-label="What Education Point offers"
+      aria-label="What Knowledge Point offers"
       className="relative overflow-hidden border-y border-border bg-[image:var(--gradient-warm)] py-4"
     >
       <div className="marquee-mask flex">

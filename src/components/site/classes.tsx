@@ -30,7 +30,7 @@ export function Classes() {
   return (
     <section id="classes" className="relative overflow-hidden py-20 sm:py-28">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
-        <div className="blob top-24 left-[-6rem] size-80 bg-[var(--peach)] opacity-50" />
+        <div className="blob top-24 -left-24 size-80 bg-(--peach) opacity-50" />
       </div>
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
@@ -45,7 +45,7 @@ export function Classes() {
             <Reveal key={g.title} delay={i * 0.1}>
               <article className="card-premium h-full p-7">
                 <div className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-3.5">
-                  <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-[image:var(--gradient-warm)]">
+                  <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-(image:--gradient-warm)">
                     <g.icon className="size-5.5" aria-hidden="true" />
                   </span>
                   <div className="min-w-0">
@@ -70,7 +70,7 @@ export function Classes() {
         </div>
 
         <Reveal delay={0.1}>
-          <p className="mx-auto mt-10 max-w-2xl rounded-2xl border border-border bg-card p-5 text-center text-sm text-muted-foreground shadow-[var(--shadow-soft)]">
+          <p className="mx-auto mt-10 max-w-2xl rounded-2xl border border-border bg-card p-5 text-center text-sm text-muted-foreground shadow-(--shadow-soft)">
             <strong className="text-foreground">All subjects</strong> are covered, and teaching
             always follows your child&apos;s own school syllabus.
           </p>

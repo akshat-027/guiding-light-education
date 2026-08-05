@@ -9,7 +9,7 @@ The design should immediately build trust with parents and encourage them to con
 PROJECT
 
 Website Name:
-Education Point
+Knowledge Point
 
 Teacher:
 Mukta
@@ -206,7 +206,7 @@ Changes background while scrolling
 
 Logo:
 
-Education Point
+Knowledge Point
 
 Menu:
 
@@ -240,7 +240,7 @@ Big heading:
 
 Subheading:
 
-With over 22 years of teaching experience, Education Point provides quality coaching from Nursery to Class 10 for all boards and all subjects in a nurturing and disciplined learning environment.
+With over 22 years of teaching experience, Knowledge Point provides quality coaching from Nursery to Class 10 for all boards and all subjects in a nurturing and disciplined learning environment.
 
 Buttons:
 
@@ -312,7 +312,7 @@ Keep everything believable.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-WHY CHOOSE EDUCATION POINT
+WHY CHOOSE KNOWLEDGE POINT
 
 Create premium feature cards.
 
@@ -510,7 +510,7 @@ Click opens chat to:
 
 FOOTER
 
-Education Point
+Knowledge Point
 
 22 Years of Excellence
 
