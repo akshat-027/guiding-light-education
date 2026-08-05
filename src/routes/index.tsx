@@ -74,7 +74,7 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <div className="min-h-dvh overflow-x-clip bg-background">
+    <div className="min-h-dvh overflow-x-clip">
       <Aurora />
       <ScrollProgress />
       <Navbar />
