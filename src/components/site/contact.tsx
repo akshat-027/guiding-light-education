@@ -128,10 +128,10 @@ export function Contact() {
               </p>
 
               <div className="mt-7 grid gap-5 sm:grid-cols-2">
-                <Field id="parent" label="Parent name" error={errors.parent} placeholder="Your full name" />
-                <Field id="student" label="Student name" error={errors.student} placeholder="Child's full name" />
-                <Field id="grade" label="Class" error={errors.grade} placeholder="e.g. Class 6" />
-                <Field id="phone" label="Phone number" type="tel" error={errors.phone} placeholder="+91 00000 00000" />
+                <Field id="parent" label="Parent name" error={errors["parent"]} placeholder="Your full name" />
+                <Field id="student" label="Student name" error={errors["student"]} placeholder="Child's full name" />
+                <Field id="grade" label="Class" error={errors["grade"]} placeholder="e.g. Class 6" />
+                <Field id="phone" label="Phone number" type="tel" error={errors["phone"]} placeholder="+91 00000 00000" />
 
                 <div className="sm:col-span-2">
                   <Label htmlFor="message" className="text-sm font-medium">
@@ -169,9 +169,9 @@ function Field({
 }: {
   id: string;
   label: string;
-  error?: string;
-  placeholder?: string;
-  type?: string;
+  error?: string | undefined;
+  placeholder?: string | undefined;
+  type?: string | undefined;
 }) {
   return (
     <div className="min-w-0">
