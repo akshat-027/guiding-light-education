@@ -1,4 +1,4 @@
-import { Facebook, GraduationCap, Instagram, Mail, MapPin, Phone, Youtube } from "lucide-react";
+import { GraduationCap, Mail, MapPin, Phone } from "lucide-react";
 import { navLinks, site } from "@/lib/site";
 
 export function Footer() {
@@ -13,25 +13,9 @@ export function Footer() {
             <span className="font-display text-lg font-bold">{site.name}</span>
           </div>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
-            {site.years} years of excellence in guiding students from Nursery to Class 10 across all
-            boards and all subjects.
+            {site.years} years of excellence in guiding students from Nursery to Class 10 across
+            all subjects.
           </p>
-          <div className="mt-6 flex gap-2">
-            {[
-              { Icon: Facebook, label: "Facebook" },
-              { Icon: Instagram, label: "Instagram" },
-              { Icon: Youtube, label: "YouTube" },
-            ].map(({ Icon, label }) => (
-              <a
-                key={label}
-                href="#home"
-                aria-label={`${label} (link coming soon)`}
-                className="grid size-11 place-items-center rounded-xl border border-border bg-card text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
-              >
-                <Icon className="size-4.5" aria-hidden="true" />
-              </a>
-            ))}
-          </div>
         </div>
 
         <nav aria-label="Footer navigation" className="min-w-0">

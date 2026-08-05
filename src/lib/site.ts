@@ -19,7 +19,6 @@ export const navLinks = [
   { label: "About", href: "#about" },
   { label: "Classes", href: "#classes" },
   { label: "Why Us", href: "#why-us" },
-  { label: "Testimonials", href: "#testimonials" },
   { label: "FAQ", href: "#faq" },
   { label: "Contact", href: "#contact" },
 ];
