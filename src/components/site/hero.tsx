@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { ArrowRight, BookOpen, MessageCircle, ShieldCheck, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { site } from "@/lib/site";
-import teacherImg from "@/assets/teacher-mukta.jpg.asset.json";
 
 const fade = (delay: number) => ({
   initial: { opacity: 0, y: 24 },
@@ -85,7 +84,7 @@ export function Hero() {
           <div className="absolute -inset-4 -z-10 rounded-[2.5rem] bg-[image:var(--gradient-warm)] opacity-70 blur-2xl" />
           <div className="overflow-hidden rounded-[2rem] border border-border bg-card shadow-[var(--shadow-lift)]">
             <img
-              src={teacherImg.url}
+              src="/TeacherMukta.jpeg"
               width={896}
               height={1194}
               alt="Mukta, the teacher at Education Point, standing in her classroom"
