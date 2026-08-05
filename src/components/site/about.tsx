@@ -23,7 +23,7 @@ export function About() {
               <p className="mt-2 font-display text-lg font-semibold">Years of teaching</p>
               <p className="mt-4 max-w-sm text-sm leading-relaxed text-foreground/80">
                 Two decades of guiding children through their most formative school years — from
-                first letters in Nursery to board preparation in Class 10.
+                first letters in Nursery to exam preparation in Class 10.
               </p>
               <div className="mt-8 grid grid-cols-2 gap-4">
                 {[
