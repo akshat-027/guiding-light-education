@@ -4,7 +4,7 @@ import { Reveal } from "./reveal";
 import { site } from "@/lib/site";
 
 const items = [
-  { icon: Award, value: <><Counter to={site.years} suffix="+" /></>, label: "Years Experience" },
+  { icon: Award, value: "Trusted", label: "Guided Learning" },
   { icon: School, value: "Nursery–10", label: "Classes Taught" },
   { icon: Sparkles, value: "Concept-first", label: "Understanding before marks" },
   { icon: BookMarked, value: "All Subjects", label: "Complete Coverage" },

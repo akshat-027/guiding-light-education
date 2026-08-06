@@ -52,10 +52,9 @@ export function About() {
           </Reveal>
           <Reveal direction="right" delay={0.14}>
             <p className="mt-5 leading-relaxed text-muted-foreground">
-              For {site.years} years, Mukta has taught children with the same belief she started
-              with: every child learns differently, and every child can do well when the basics are
-              clear. At {site.name}, lessons begin with understanding the concept — never with rote
-              memorisation.
+              For years, Mukta has taught children with the same belief she started with: every child
+              learns differently, and every child can do well when the basics are clear. At {site.name},
+              lessons begin with understanding the concept — never with rote memorisation.
             </p>
           </Reveal>
           <Reveal direction="right" delay={0.2}>

@@ -3,7 +3,6 @@ const phrases = [
   "All Subjects",
   "Small Batches",
   "Concept-first Teaching",
-  "22 Years of Experience",
   "Personal Attention",
   "Regular Assessments",
   "Parent Updates",

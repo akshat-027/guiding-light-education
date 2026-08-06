@@ -38,9 +38,8 @@ export function Hero() {
             {...fade(0.2)}
             className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg"
           >
-            With over {site.years} years of teaching experience, {site.name} provides quality
-            coaching from Nursery to Class 10 in all subjects, in a nurturing and disciplined
-            learning environment.
+            {site.name} provides quality coaching from Nursery to Class 10 in all subjects, in a
+            nurturing and disciplined learning environment.
           </motion.p>
 
           <motion.div {...fade(0.3)} className="mt-9 flex flex-wrap gap-3">
@@ -107,8 +106,8 @@ export function Hero() {
               <ShieldCheck className="size-5 text-primary" aria-hidden="true" />
             </span>
             <span className="min-w-0">
-              <span className="block font-display text-sm font-bold">{site.years} Years</span>
-              <span className="block text-xs text-muted-foreground">Of teaching experience</span>
+              <span className="block font-display text-sm font-bold">All Subjects</span>
+              <span className="block text-xs text-muted-foreground">Concept-first teaching</span>
             </span>
           </div>
         </motion.div>

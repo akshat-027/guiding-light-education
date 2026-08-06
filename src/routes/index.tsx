@@ -4,10 +4,7 @@ import { Navbar } from "@/components/site/navbar";
 import { Hero } from "@/components/site/hero";
 import { Trust } from "@/components/site/trust";
 import { About } from "@/components/site/about";
-import { WhyUs } from "@/components/site/why-us";
 import { Classes } from "@/components/site/classes";
-import { Approach } from "@/components/site/approach";
-import { Faq, faqs } from "@/components/site/faq";
 import { Marquee } from "@/components/site/marquee";
 import { Aurora } from "@/components/site/aurora";
 import { ScrollProgress } from "@/components/site/scroll-progress";
@@ -17,9 +14,9 @@ import { Footer } from "@/components/site/footer";
 import { WhatsAppFab } from "@/components/site/whatsapp-fab";
 import { site } from "@/lib/site";
 
-const title = "Knowledge Point — Coaching from Nursery to Class 10 | 22 Yrs";
+const title = "Knowledge Point — Coaching from Nursery to Class 10";
 const description =
-  "Knowledge Point by Mukta: 22 years of experienced coaching for Nursery to Class 10 in all subjects, with small batches and personal attention.";
+  "Knowledge Point by Mukta: experienced coaching for Nursery to Class 10 in all subjects, with small batches and personal attention.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -55,18 +52,6 @@ export const Route = createFileRoute("/")({
           knowsAbout: ["Nursery to Class 10 tuition", "All subjects", "Concept-first teaching"],
         }),
       },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: faqs.map((f) => ({
-            "@type": "Question",
-            name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
     ],
   }),
   component: Index,
@@ -83,10 +68,7 @@ function Index() {
         <Trust />
         <About />
         <Marquee />
-        <WhyUs />
         <Classes />
-        <Approach />
-        <Faq />
         <Cta />
         <Contact />
       </main>

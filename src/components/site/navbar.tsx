@@ -37,7 +37,7 @@ export function Navbar() {
               {site.name}
             </span>
             <span className="block text-[0.68rem] tracking-[0.18em] text-muted-foreground uppercase">
-              Since 22 Years
+              Trusted Teaching
             </span>
           </span>
         </a>

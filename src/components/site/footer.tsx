@@ -13,8 +13,7 @@ export function Footer() {
             <span className="font-display text-lg font-bold">{site.name}</span>
           </div>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
-            {site.years} years of excellence in guiding students from Nursery to Class 10 across
-            all subjects.
+            Trusted guidance for students from Nursery to Class 10 across all subjects.
           </p>
         </div>
 
